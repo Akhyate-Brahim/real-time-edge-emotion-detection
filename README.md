@@ -67,15 +67,14 @@ Label set (FERPlus 8 classes): Neutral, Happy, Surprise, Sad, Anger, Disgust, Fe
 Prerequisites
 - Python 3.9+
 - PyTorch (CPU or CUDA), torchvision
-- OpenCV (`opencv-python`)
-
+- OpenCV
 
 Models and assets
 - YuNet ONNX: `face_detection_yunet.onnx`.
 - QCS weights (choose one in `resources/`):
-  - `qcs_fp16_state.pth` (default in code; good for GPU)
-  - `qcs_fp32_state.pth` (portable, CPU-friendly)
-  - `qcs_int8_state.pth` / `qcs_int8pack_weights.npz` (quantized option)
+  - `qcs_fp16_state.pth`
+  - `qcs_fp32_state.pth` 
+  - `qcs_int8_state.pth` / `qcs_int8pack_weights.npz`
 - QCS source is vendored under `QCS-main/` and imported at runtime.
 
 If you need environment variables or ports (for older Flask skeleton), ignore them—this repo runs locally from Python scripts.
